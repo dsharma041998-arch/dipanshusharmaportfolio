@@ -1,0 +1,11 @@
+{
+  "name": "dipanshu-sharma-portfolio",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Personal portfolio of Dipanshu Sharma — Business Analytics, AI & Digital Strategy",
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "build": "node -e \"console.log('Static portfolio: no compilation required.')\"",
+    "preview": "npx --yes serve ."
+  }
+}
